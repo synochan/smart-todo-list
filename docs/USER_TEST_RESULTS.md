@@ -47,7 +47,7 @@ Flexible Doer was rated the same or higher than Structured Planner by all five t
 | Relevant help for each user type | Planner gave an order and a reminder. Flexible gave a task that fit 30 minutes and flagged a skipped task. |
 | Useful and appropriate suggestions | The accepted "Do now" task was finished in the same session. |
 | Accept, reject or modify | All three were used in both modes (P-4, F-5). |
-| Feeling in control | Not rated separately. The log and final lists show that the user's choices were followed. |
+| Feeling in control | One tester answered this question and gave 4 out of 5. The other four were not recorded. The log and final lists show that the user's choices were followed. |
 
 ## Examples of autonomy
 | Supports or limits | Mode | Example | Photo |

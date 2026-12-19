@@ -40,7 +40,7 @@ We also know a suggestion can still influence people even when it is optional. S
 
 Our testing showed both independence and influence. In the planner mode, the app suggested starting with "Submit quarterly report", but Modify was used to try "Book dentist" first (photo P-3). In the final list, "Book dentist" was still above "Lab report", even though the lab report was more urgent (photo P-4). The app accepted this without a warning. In the flexible mode, the app suggested rescheduling a skipped task. That was rejected, and later the task was split instead (photo F-5). By the end, the decision log showed one accepted, one rejected and one modified suggestion in each mode.
 
-The app still had some influence. It decided which tasks appeared on the cards, and the "Do now" task was accepted as it was. We think this is a fair kind of influence, because the suggestion was visible and could be refused. The final decisions were made by the user.
+The app still had some influence. It decided which tasks appeared on the cards, and the "Do now" task was accepted as it was. We think this is a fair kind of influence, because the suggestion was visible and could be refused. The final decisions were made by the user. When asked how in control they felt, one tester gave 4 out of 5. We only recorded one answer to this question, so it does not speak for the whole group.
 
 ![Changing the suggested order with Modify before applying it](evidence/P-3.png)
 *Photo P-3: Changing the suggested order with Modify before applying it*
