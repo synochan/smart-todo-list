@@ -24,7 +24,7 @@ In our testing, all five of us used both modes. The clearest help came from the 
 
 In the Structured Planner mode, the app put the overdue report first and offered a reminder for a task due the next day (photo P-suggestions). These were relevant, but the suggested order was not simply followed. It was changed using Modify (photos P-3 and P-4).
 
-Four of us gave an overall rating for each mode. Flexible Doer averaged 4.75 out of 5 and Structured Planner averaged 3.75. Nobody rated the planner higher than the flexible mode. We did not record the reasons, so we can only say that the flexible mode was received better. Our answer is yes, the AI features helped, but more clearly in the flexible mode. The full results are in `USER_TEST_RESULTS.md`.
+Each of us gave an overall rating for each mode. Flexible Doer averaged 4.8 out of 5 and Structured Planner averaged 3.8. Nobody rated the planner higher than the flexible mode. We did not record the reasons, so we can only say that the flexible mode was received better. Our answer is yes, the AI features helped, but more clearly in the flexible mode. The full results are in `USER_TEST_RESULTS.md`.
 
 ## 3. Were users able to make independent decisions, or did the application influence their choices?
 

@@ -16,11 +16,11 @@ Each tester gave one overall rating per mode (1 = very poor, 5 = very good).
 | Charmaine Opiso | 3 | 4 |
 | Christian Dagcuta | 4 | 5 |
 | Threcia Mae Cabuguason | 3 | 5 |
-| Jiane Rackyle Sarting | no rating submitted | no rating submitted |
+| Jiane Rackyle Sarting | 4 | 5 |
 | Carmeli Jean Marie Gadrinab | 5 | 5 |
-| **Average (4 ratings)** | **3.75** | **4.75** |
+| **Average** | **3.8** | **4.8** |
 
-Flexible Doer was rated the same or higher than Structured Planner by everyone who gave a rating.
+Flexible Doer was rated the same or higher than Structured Planner by all five testers.
 
 ## What happened on screen
 ### Structured Planner
@@ -60,6 +60,6 @@ Flexible Doer was rated the same or higher than Structured Planner by everyone w
 
 ## Limits of this test
 - All testers are members of the group that made the app, so the ratings may be kinder than those of outside users.
-- Four of five testers gave ratings, and each is one overall score per mode.
+- Each rating is one overall score per mode, so we cannot compare the five observation points by number.
 - We did not record written comments, so we cannot say why the ratings differ.
 - Claude API suggestions were not tested.
