@@ -24,7 +24,13 @@ In our testing, all five of us used both modes. The clearest help came from the 
 
 In the Structured Planner mode, the app put the overdue report first and offered a reminder for a task due the next day (photo P-suggestions). These were relevant, but the suggested order was not simply followed. It was changed using Modify (photos P-3 and P-4).
 
-Each of us gave an overall rating for each mode. Flexible Doer averaged 4.8 out of 5 and Structured Planner averaged 3.8. Nobody rated the planner higher than the flexible mode. We did not record the reasons, so we can only say that the flexible mode was received better. Our answer is yes, the AI features helped, but more clearly in the flexible mode. The full results are in `USER_TEST_RESULTS.md`.
+Each of us gave an overall rating for each mode. Flexible Doer averaged 4.8 out of 5 and Structured Planner averaged 3.8. Nobody rated the planner higher than the flexible mode. We did not record the reasons, so we can only say that the flexible mode was received better. One possible explanation, based on the design and not on tester comments, is that the flexible mode asks for less: a task needs only a title and an effort tag, and there are no due dates or overdue warnings. The planner mode has more fields to fill in. We would need to ask testers directly to confirm this. Our answer is yes, the AI features helped, but more clearly in the flexible mode. The full results are in `USER_TEST_RESULTS.md`.
+
+![The accepted "Do now" task in the Focus section](evidence/F-3.png)
+*Photo F-3: The accepted "Do now" task in the Focus section*
+
+![Priority and reminder suggestions in the planner mode](evidence/P-suggestions.png)
+*Photo P-suggestions: Priority and reminder suggestions in the planner mode*
 
 ## 3. Were users able to make independent decisions, or did the application influence their choices?
 
@@ -35,6 +41,12 @@ We also know a suggestion can still influence people even when it is optional. S
 Our testing showed both independence and influence. In the planner mode, the app suggested starting with "Submit quarterly report", but Modify was used to try "Book dentist" first (photo P-3). In the final list, "Book dentist" was still above "Lab report", even though the lab report was more urgent (photo P-4). The app accepted this without a warning. In the flexible mode, the app suggested rescheduling a skipped task. That was rejected, and later the task was split instead (photo F-5). By the end, the decision log showed one accepted, one rejected and one modified suggestion in each mode.
 
 The app still had some influence. It decided which tasks appeared on the cards, and the "Do now" task was accepted as it was. We think this is a fair kind of influence, because the suggestion was visible and could be refused. The final decisions were made by the user.
+
+![Changing the suggested order with Modify before applying it](evidence/P-3.png)
+*Photo P-3: Changing the suggested order with Modify before applying it*
+
+![The final planner list and the decision log](evidence/P-4.png)
+*Photo P-4: The final planner list and the decision log*
 
 ## 4. What features or design decisions supported or limited user autonomy?
 
@@ -56,6 +68,9 @@ The app still had some influence. It decided which tasks appeared on the cards, 
 - Supported: the user placed a low priority task above more urgent ones, and the app followed that order (photos P-3 and P-4).
 - Supported: the user was not stuck with the app's idea for a skipped task and chose to split it instead (photo F-5).
 - Limited: after a suggestion was rejected, the same one came back the next time we pressed Get suggestions (photo F-5). The app does not remember a "no", so the user has to refuse again. This is the first thing we would improve.
+
+![The skipped task split into three parts, with the decision log](evidence/F-5.png)
+*Photo F-5: The skipped task split into three parts, with the decision log*
 
 ## 5. Why is user autonomy important in today's intelligent and personalized digital environment?
 
